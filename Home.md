@@ -12,7 +12,7 @@ Use the links below to jump directly to the section you need:
   Step-by-step instructions for installing the plugin, creating quizzes, and running them at runtime.
 
 - [Backend Overview](https://github.com/sam-murrandah/GPG315_2_1031741/wiki/Backend-Overview)  
-  A technical look under the hood at the architecture, data flow, and runtime logic.
+  A technical look at the architecture, data flow, and runtime logic.
 
 - [Troubleshooting](https://github.com/sam-murrandah/GPG315_2_1031741/wiki/Troubleshooting)  
   Common issues, quick fixes, and tips for resolving setup or runtime problems.
