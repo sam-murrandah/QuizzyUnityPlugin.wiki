@@ -76,9 +76,9 @@ After analysing five popular quiz-related plugins available for Unity, several g
 |-------------------------------|---------------|-----------------|-------------------|----------------|---------|
 | **Trivia Quiz Game Template** | No            | No              | No                | Limited        | $30     |
 | **Easy Quiz Editor**          | Partial       | No              | No                | Limited        | $25     |
-| **Trivia Quiz Kit**           | No            | No              | No                | Limited        | $20     |
-| **Quiz Generator**            | No            | No              | No                | No             | $15     |
-| **QuizApp Trivia Template**   | No            | No              | No                | Limited        | $45     |
+| **Trivia Quiz Kit**           | No            | No              | No                | Limited        | $100     |
+| **Quiz Generator**            | No            | No              | No                | No             | $8     |
+| **QuizApp Trivia Template**   | No            | No              | No                | Limited        | $20     |
 | **Quizzy Plugin**             | Yes           | Yes             | Yes               | Yes            | Free |
 
 ---
