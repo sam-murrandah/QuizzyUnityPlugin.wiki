@@ -1,0 +1,1 @@
+Most existing solutions lack a fully visual, node-based approach combined with branching logic, user-defined styling, and runtime analytics integration. They either focus on static quizzes or provide no analytics at all.
