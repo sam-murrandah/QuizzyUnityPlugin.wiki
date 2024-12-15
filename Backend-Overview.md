@@ -1,4 +1,4 @@
-### Key Components:
+## Key Components:
 
 * QuizGraphView: Custom GraphView for creating nodes.
 * StartNode, MultipleChoiceNode, TrueFalseNode: Different node types for quiz logic.
