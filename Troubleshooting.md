@@ -57,5 +57,3 @@
 - Use Unity's Profiler to identify bottlenecks in runtime execution.
 
 ---
-
-By addressing these common issues, you can ensure the **Quizzy Plugin** runs smoothly both in the editor and at runtime. If problems persist, double-check the plugin's setup or refer to the Unity documentation for related features.
