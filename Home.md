@@ -27,5 +27,3 @@ Use the links below to jump directly to the section you need:
   Insights into the development process, lessons learned, and personal takeaways.
 
 ---
-
-With Quizzy, you’re just a few clicks away from crafting fully interactive, flexible quizzes right inside Unity. Let’s get started!
