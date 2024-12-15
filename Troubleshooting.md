@@ -1,4 +1,4 @@
-## Common Issues & Fixes#
+## Common Issues & Fixes
 
 ### Edges Not Connecting or Missing
 Check if GUIDs are generated and all nodes have unique GUIDs.
